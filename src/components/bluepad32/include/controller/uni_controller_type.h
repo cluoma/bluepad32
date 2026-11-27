@@ -74,6 +74,7 @@ typedef enum {
 
     // Pico2Maple
     k_eControllerType_DreamwaveController = 58,
+    k_eControllerType_BitLinkDCController = 59,
 
     k_eControllerType_LastController,  // Don't add game controllers below this enumeration - this enumeration can
     // change value
@@ -129,6 +130,7 @@ const char* uni_guess_controller_name(uint16_t vid, uint16_t pid);
 #define CONTROLLER_TYPE_GenericKeyboard k_eControllertype_GenericKeyboard
 #define CONTROLLER_TYPE_GenericMouse k_eControllertype_GenericMouse
 #define CONTROLLER_TYPE_DreamwaveController k_eControllerType_DreamwaveController
+#define CONTROLLER_TYPE_BitLinkDCController k_eControllerType_BitLinkDCController
 // Bluepad32 end
 
 #endif  // UNI_CONTROLLER_TYPE_H

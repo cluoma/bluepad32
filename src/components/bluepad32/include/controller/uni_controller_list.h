@@ -673,6 +673,7 @@ static const uni_controller_description_t arrControllers[] = {
 
         // Bluepad32 addons to here.
 		{ MAKE_CONTROLLER_ID( 0x048f, 0x0002 ), k_eControllerType_DreamwaveController, NULL },	// Dreamwave Controller
+		{ MAKE_CONTROLLER_ID( 0x303a, 0x4003 ), k_eControllerType_BitLinkDCController, NULL },	// 8BitMods BitLink DC
 };
 
 // clang-format on
